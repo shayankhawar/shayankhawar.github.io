@@ -45,7 +45,8 @@
     article p, #education p { max-width: 66ch; }
     .detail { color: var(--muted); font-size: .95rem; }
     .thesis { margin-top: .8rem; }
-    footer { padding-block: 1.4rem; border-top: 1px solid var(--rule); font-size: .94rem; }
+    address { display: grid; justify-items: start; gap: .45rem; font-style: normal; }
+    address a { overflow-wrap: anywhere; }
     @media (max-width: 44rem) {
       .hero, main section { grid-template-columns: 1fr; }
       main section { gap: 1.35rem; }
@@ -55,7 +56,7 @@
       @page { margin: 16mm; }
       body, header { background: white; }
       .wrap { width: 100%; }
-      nav, .skip, footer { display: none; }
+      nav, .skip { display: none; }
       .hero, main section { display: block; padding-block: 1rem; }
       h1 { font-size: 26pt; }
       h2 { margin-bottom: .7rem; font-size: 17pt; }
@@ -71,6 +72,7 @@
       <nav aria-label="Profile navigation">
         <a href="#work">Selected work</a>
         <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
         <a href="https://github.com/shayankhawar">GitHub profile</a>
       </nav>
       <div class="hero">
@@ -111,7 +113,13 @@
         <p class="thesis">For my thesis, <em>Reference Design of a Learned Image Signal Processor for Hardware Implementation</em>, I built Python and Verilog references and traced a discrepancy in the output to the layout of the model weights.</p>
       </div>
     </section>
+    <section id="contact" aria-labelledby="contact-title">
+      <h2 id="contact-title">Contact</h2>
+      <address>
+        <a href="mailto:shayan.khawar123@gmail.com">shayan.khawar123@gmail.com</a>
+        <a href="https://www.linkedin.com/in/muhammad-shayan-khawar/">Connect on LinkedIn</a>
+      </address>
+    </section>
   </main>
-  <footer><div class="wrap"><a href="https://shayankhawar.github.io/tu-delft-research-portfolio/">Research portfolio for TU Delft</a></div></footer>
 </body>
 </html>
